@@ -36,3 +36,9 @@ The timestamps must follow the order above. Duplicate, missing and unexpected fi
 Valid records produce JSON on standard output with actual, target and excess seconds per objective. Exit 0 means both targets were met. Exit 1 means at least one target was missed. Exit 2 indicates bad input and sends diagnostics to standard error.
 
 This tool evaluates supplied measurements. It does not access backups, restore data or verify the operator’s evidence.
+
+## From remote access to recovery testing
+
+[Remote access](https://github.com/CLERC-Tom/Personnal_VPN_Tunnel) → [FinSec-Auditor](https://github.com/CLERC-Tom/Finsec-Auditor) → [Evidence Ledger](https://github.com/CLERC-Tom/evidence-ledger) → **Restore Drill**
+
+A recent exercise can still miss a recovery target. In this example, record December 24 as the observation date in [Evidence Ledger](https://github.com/CLERC-Tom/evidence-ledger) and keep the overrun of three minutes in the drill report. The inventory tracks how recent the evidence is, regardless of the result.
